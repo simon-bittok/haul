@@ -1,0 +1,18 @@
+[package]
+name = "haul"
+version = "0.1.0"
+edition = "2024"
+
+[[bin]]
+name = "haul"
+path = "src/bin/main.rs"
+
+[lib]
+name = "haul"
+path = "src/lib.rs"
+
+[dependencies]
+color-eyre = "0.6.5"
+inquire = "0.9.3"
+inquire-derive = "0.9.3"
+thiserror = "2.0.18"
